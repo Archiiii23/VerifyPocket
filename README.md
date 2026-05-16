@@ -1,74 +1,62 @@
-# Welcome to your Lovable project
+# CredentialPass (VerifyPocket)
 
-## Project info
+**Your Digital Credential Passport**
 
-**URL**: https://lovable.dev/projects/0993604e-2e79-4557-b2b7-b379761a75dc
+Securely store, manage, and share your academic and professional achievements on the blockchain with CredentialPass.
 
-## How can I edit this code?
+## Overview
 
-There are several ways of editing your application.
+CredentialPass leverages blockchain technology to ensure that your credentials are tamper-proof, verifiable, and entirely under your control. 
 
-**Use Lovable**
+## Technologies Used
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/0993604e-2e79-4557-b2b7-b379761a75dc) and start prompting.
+This project is built with a modern full-stack web3 architecture:
+- **Frontend**: React, Vite, TypeScript
+- **UI/Styling**: Tailwind CSS, shadcn-ui, Framer Motion
+- **Web3**: Wagmi, Viem
+- **Backend**: Express.js, MongoDB (Mongoose)
 
-Changes made via Lovable will be committed automatically to this repo.
+## Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
+- Node.js (v18+ recommended)
+- MongoDB (running locally or a connection string)
+- npm or yarn
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Archiiii23/VerifyPocket.git
+   cd VerifyPocket
+   ```
 
-Follow these steps:
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+3. **Start the database:**
+   If you have MongoDB installed locally, you can use the provided script:
+   ```bash
+   npm run db:start
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+4. **Environment Variables:**
+   Create a `.env` file in the root directory and add the necessary variables for your MongoDB connection and any Web3 providers.
 
-# Step 3: Install the necessary dependencies.
-npm i
+5. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   This will start both the Vite client and the Express server concurrently.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+## Scripts
 
-**Edit a file directly in GitHub**
+- `npm run dev`: Starts the frontend and backend in development mode.
+- `npm run build`: Builds the client for production.
+- `npm run db:start`: Creates a local DB directory and starts `mongod`.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Contributing
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/0993604e-2e79-4557-b2b7-b379761a75dc) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-# VerifyPocket
+Feel free to open issues or submit pull requests for any bugs or feature enhancements.
